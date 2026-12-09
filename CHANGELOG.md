@@ -1,0 +1,67 @@
+SC MISSION CONTROL
+PATCH NOTES – VERSION 6.3.0
+09. Dezember 2026
+Made by VapingHunter
+============================================================
+
+NEU – DAUERHAFTE FINANZHISTORIE
+- Missionen, Geldbewegungen, Items, Warenhandel, Einnahmen,
+  Ausgaben und Stundenstatistiken bleiben nach Neustarts erhalten.
+- Neue Spielsitzungen ergänzen die bisherige Historie.
+- Vorhandene, nachvollziehbare Buchungen aus älteren Versionen
+  werden automatisch aus dem lokalen SQLite-Archiv übernommen.
+- Historische Einträge stehen zunächst schreibgeschützt zur Ansicht bereit.
+- Verbesserte Erkennung fortgeführter Missionen über Sitzungsgrenzen.
+
+NEU – FILTER UND SUCHE
+- Zeitfilter: aktuelle Sitzung, heute, gestern, letzte 7 Tage,
+  letzte 30 Tage, dieser Monat, eigener Zeitraum und Gesamt.
+- Kategorien: Missionen, Items, Warenhandel, Reparatur, Munition,
+  Treibstoff, Versicherung und sonstige Ausgaben.
+- Freitextsuche nach Gegenständen, Missionen und anderen Einträgen.
+- Sortierung über anklickbare Tabellenüberschriften.
+- Anzeige der gefilterten Einnahmen, Ausgaben und des Nettosaldos.
+- Datumsanzeige inklusive Jahreszahl.
+- Filter lassen sich jederzeit zurücksetzen.
+
+NEU – PERSÖNLICHE STATISTIK
+- Tages-, Wochen-, Monats- und Gesamtübersicht.
+- Einnahmen, Ausgaben und Nettosaldo.
+- Erfasste Sitzungszeit und durchschnittlicher Nettoverdienst pro Stunde,
+  sofern ausreichend historische Zeitdaten vorhanden sind.
+- Versorgungskosten nach Kategorie.
+- Übersicht geschätzter Missionserträge.
+- Handelssaldo je Ware (kein garantierter realisierter Handelsgewinn).
+
+CLOUD UND OFFLINE-MODUS
+- Automatische API-Abfrage beim Programmstart.
+- Regelmäßige Synchronisation alle 5 Minuten während einer Spielsitzung
+  und alle 15 Minuten bei geöffnetem Tool ohne aktive Spielsitzung.
+- Lokal zwischengespeicherte Missionsdaten stehen auch offline bereit.
+- Wartende Missionswerte werden bei erneuter Verbindung synchronisiert.
+- Persönliche Finanzhistorie bleibt ausschließlich lokal gespeichert.
+- Regelmäßige Abfragen reduzieren das Risiko einer automatischen
+  Supabase-Pausierung; bei geschlossenem Tool erfolgen keine Abfragen.
+  Eine dauerhafte Verfügbarkeit ist im kostenlosen Tarif nicht garantiert.
+
+WEITERHIN ENTHALTEN
+- Schnelleingabe: Reparatur, Munition, Quantum- und Hydrogen-Treibstoff.
+- Enter speichert und wechselt zur nächsten Kategorie; leere Eingaben
+  werden übersprungen.
+- Missionserkennung, Belohnungs-Popup und manuelle Missionsgebühren.
+- Gemeinsame Missionsdatenbank und lokaler Spieldatenkatalog.
+- Itemkäufe, Warenhandel, manuelle Ausgaben und CSV-Export.
+- Kompakte, zentrierte Oberfläche mit abgerundeten Bedienelementen.
+
+UPDATE UND KOMPATIBILITÄT
+- Eigenständige Windows-64-Bit-EXE; keine Python-Installation erforderlich.
+- Bestehende EXE kann ersetzt werden; vorhandene lokale Daten bleiben erhalten.
+- Ältere, unvollständig aufgezeichnete Vorgänge lassen sich nicht vollständig
+  rekonstruieren. Fehlende Beträge werden nicht erfunden.
+- Neustart, Archivimport, Filter, Versorgungseingabe, Offline-Cache und
+  EXE-Selbsttest wurden mit Testdaten erfolgreich geprüft.
+- Die EXE ist nicht digital signiert; Windows SmartScreen kann warnen.
+
+============================================================
+SC Mission Control – kostenloses Community-Tool
+Made by VapingHunter
