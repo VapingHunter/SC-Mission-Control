@@ -4,6 +4,14 @@
 
 Made by VapingHunter | Version 6.3.0 | Windows 64 Bit | Kostenlos
 
+<p align="center">
+  <a href="https://github.com/VapingHunter/SC-Mission-Control/releases/latest">
+    <img alt="AKTUELLE VERSION HERUNTERLADEN" src="https://img.shields.io/badge/%E2%86%93%20AKTUELLE%20VERSION-HERUNTERLADEN-2ea44f?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+</p>
+
+**[Aktuelle Version herunterladen](https://github.com/VapingHunter/SC-Mission-Control/releases/latest)** – Windows 64 Bit
+
 ## Funktionen
 - Automatische Auswertung der Game.log während einer Spielsitzung.
 - Missionserkennung, Belohnungs-Popup, Missionsgebühren und Gruppenanteile.
