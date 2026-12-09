@@ -1,1 +1,41 @@
-# SC-Mission-Control
+# SC Mission Control
+
+**Dein persönlicher Finanz- und Missionstracker für Star Citizen.**
+
+Made by VapingHunter | Version 6.3.0 | Windows 64 Bit | Kostenlos
+
+## Funktionen
+- Automatische Auswertung der Game.log während einer Spielsitzung.
+- Missionserkennung, Belohnungs-Popup, Missionsgebühren und Gruppenanteile.
+- Erfassung protokollierter Itemkäufe, Verkäufe sowie Warenhandel.
+- Manuelle Kosten für Reparatur, Munition, Quantum- und Hydrogen-Treibstoff sowie Versicherung.
+- Dauerhafte lokale Finanzhistorie über mehrere Sitzungen hinweg.
+- Suche, Kategorie- und Zeitfilter, sortierbare Tabellen und CSV-Export.
+- Tages-, Wochen-, Monats- und Stundenstatistiken.
+- Gemeinsame Missionsbelohnungsdatenbank über Supabase.
+
+## Schnellstart
+1. Die aktuelle Windows-EXE herunterladen und starten.
+2. Bei Bedarf den Pfad zur Game.log auswählen (standardmäßig im LIVE-Installationsordner).
+3. Den aktuellen aUEC-Kontostand und die Gruppengröße eingeben.
+4. Auf START klicken und Star Citizen spielen.
+5. Bei Missionsannahme die Belohnung im Popup bestätigen. Negative Beträge stehen für Gebühren.
+6. Über Versorgung die Reparatur-, Munitions- und Treibstoffkosten nacheinander eingeben. Enter bestätigt oder überspringt ein leeres Feld.
+
+Python und eine eigene Supabase-Einrichtung sind nicht erforderlich. Ein Kontoabgleich ist sinnvoll, wenn Zahlungen nicht im Spielprotokoll erscheinen.
+
+## Datenschutz und Cloud
+Persönliche Finanzdaten werden lokal in SQLite gespeichert. Gemeinsame Missionswerte werden mit Supabase synchronisiert. Das Tool verwendet einen lokalen Cloud-Cache und kann bei einem Verbindungsausfall weiterarbeiten. Die Synchronisation erfolgt beim Programmstart, während aktiver Sitzungen regelmäßig alle fünf Minuten und ansonsten alle 15 Minuten. Bei geschlossenem Tool erfolgen keine Abfragen.
+
+## Hinweise
+Nicht alle Spieltransaktionen sind in der Game.log enthalten. Nicht eindeutig belegbare Zahlungen müssen gegebenenfalls manuell erfasst werden. Geschätzte Missionsbelohnungen sind von bestätigten Buchungen zu unterscheiden. Alte, unvollständige Archivdaten können nicht vollständig rekonstruiert werden.
+
+Die EXE ist nicht digital signiert; Windows SmartScreen kann eine Warnung anzeigen. Das Tool ist ein unabhängiges Fanprojekt und kein offizielles Produkt von Cloud Imperium Games.
+
+## Aktuelle Version
+Version 6.3.0 – dauerhafte Finanzhistorie, Filterfunktionen und erweiterte Statistiken.
+
+## Autor
+VapingHunter
+
+[Versionshinweise](CHANGELOG.md)
