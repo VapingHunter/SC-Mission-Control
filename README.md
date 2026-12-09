@@ -2,7 +2,7 @@
 
 **Dein persönlicher Finanz- und Missionstracker für Star Citizen.**
 
-Made by VapingHunter | Version 6.3.0 | Windows 64 Bit | Kostenlos
+Made by VapingHunter | Version 1.0.0 | Windows 64 Bit | Kostenlos
 
 <p align="center">
   <a href="https://github.com/VapingHunter/SC-Mission-Control/releases/latest">
@@ -41,7 +41,7 @@ Nicht alle Spieltransaktionen sind in der Game.log enthalten. Nicht eindeutig be
 Die EXE ist nicht digital signiert; Windows SmartScreen kann eine Warnung anzeigen. Das Tool ist ein unabhängiges Fanprojekt und kein offizielles Produkt von Cloud Imperium Games.
 
 ## Aktuelle Version
-Version 6.3.0 – dauerhafte Finanzhistorie, Filterfunktionen und erweiterte Statistiken.
+Version 1.0.0 – erster offizieller stabiler Release. Die vorherige Entwicklungsfassung 6.3.0 bleibt als historischer Stand erhalten.
 
 ## Autor
 VapingHunter
