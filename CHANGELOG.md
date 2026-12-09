@@ -1,5 +1,5 @@
 SC MISSION CONTROL
-PATCH NOTES – VERSION 6.3.0
+PATCH NOTES – VERSION 1.0.0 (ERSTER OFFIZIELLER RELEASE)
 09. Dezember 2026
 Made by VapingHunter
 ============================================================
