@@ -1,3 +1,16 @@
+## v1.0.1
+
+- **Missionsbeträge:** Belohnungen und Gebühren werden automatisch übernommen, sobald mindestens drei unterschiedliche Nutzer-IDs denselben Betrag im selben Spielbuild bestätigt haben und keine abweichende Beobachtung vorliegt. Nach einem Spielupdate beginnt die Bestätigung für den neuen Build von vorn.
+- **Belohnungs-Pop-up:** Ein einzelner unbestätigter Betrag erscheint als Vorschlag. Bei bereits bestätigten Beträgen entfällt das Pop-up. Die Abfragen lassen sich abschalten. Automatisch übernommene Beträge zählen nicht als Nutzerbestätigung.
+- **Spielerüberweisungen:** Gesendete und empfangene aUEC werden mit Empfänger bzw. Absender als Ausgaben oder Einnahmen erfasst. Wiederholte Anzeigemeldungen zählen nur einmal. Ältere Logs werden nicht automatisch nachgebucht.
+- **Kontostandabgleich:** Liegt der eingegebene Kontostand unter der Schätzung, wird der Fehlbetrag als „Sonstiges | Kontostandabgleich“ erfasst.
+- **Manuelle Ausgaben:** Die allgemeine Kategorie „Treibstoff“ entfällt in der Auswahlliste. Quantum- und Hydrogen-Treibstoff bleiben getrennt auswählbar. Historische Buchungen bleiben erhalten.
+- **Lokale Daten:** Die Version nutzt den bisherigen AppData-Datenordner und sichert eine vorhandene SQLite-Datenbank vor nötigen Schemaergänzungen.
+
+Windows 64 Bit. Die EXE ist nicht digital signiert.
+
+---
+
 SC MISSION CONTROL
 PATCH NOTES – VERSION 1.0.0 (ERSTER OFFIZIELLER RELEASE)
 09. Dezember 2026
