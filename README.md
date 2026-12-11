@@ -41,7 +41,7 @@ Nicht alle Spieltransaktionen sind in der Game.log enthalten. Nicht eindeutig be
 Die EXE ist nicht digital signiert; Windows SmartScreen kann eine Warnung anzeigen. Das Tool ist ein unabhängiges Fanprojekt und kein offizielles Produkt von Cloud Imperium Games.
 
 ## Aktuelle Version
-Version 1.0.0 – erster offizieller stabiler Release. Die vorherige Entwicklungsfassung 6.3.0 bleibt als historischer Stand erhalten.
+Version 1.0.1 ergänzt bestätigte Missionsbeträge, Spielerüberweisungen und den automatischen Fehlbetrag beim Kontostandabgleich.
 
 ## Autor
 VapingHunter
