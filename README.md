@@ -2,7 +2,7 @@
 
 **Dein persönlicher Finanz- und Missionstracker für Star Citizen.**
 
-Made by VapingHunter | Version 1.0.1 | Windows 64 Bit | Kostenlos
+Made by VapingHunter | Version 1.1.0 | Windows 64 Bit | Kostenlos
 
 <p align="center">
   <a href="https://github.com/VapingHunter/SC-Mission-Control/releases/latest">
@@ -11,6 +11,14 @@ Made by VapingHunter | Version 1.0.1 | Windows 64 Bit | Kostenlos
 </p>
 
 **[Aktuelle Version herunterladen](https://github.com/VapingHunter/SC-Mission-Control/releases/latest)** – Windows 64 Bit
+
+## Neu in v1.1.0
+- Neuer Live-Telemetrie-Reiter für Spieler, Schiff und Flugwerte.
+- Frei wählbare Kategorien, anpassbare Schriftgröße und gespeicherte Ansicht.
+- In Telemetrie-Sitzungen werden tatsächliche Kontostandsänderungen erfasst und eindeutigen Vorgängen zugeordnet.
+- Ohne Telemetrie bleibt die bisherige Game.log-Auswertung verfügbar.
+
+Für die optionale Telemetrie im Spiel den Zugriff auf lokale Dienste auf „Nur lokal“ stellen und Spiel-Telemetrie aktivieren. Telemetrie-Aktionen können ausgeschaltet bleiben. Im Reiter „Live Telemetry“ das passende offizielle SDK importieren, die Passphrase aus dem Spiel eingeben und vor dem Sitzungsstart verbinden. Die Telemetrie wird lokal verarbeitet.
 
 ## Funktionen
 - Automatische Auswertung der Game.log während einer Spielsitzung.
@@ -22,7 +30,7 @@ Made by VapingHunter | Version 1.0.1 | Windows 64 Bit | Kostenlos
 - Tages-, Wochen-, Monats- und Stundenstatistiken.
 - Gemeinsame Missionsbelohnungsdatenbank über Supabase.
 
-## Schnellstart
+## Schnellstart ohne Telemetrie
 1. Die aktuelle Windows-EXE herunterladen und starten.
 2. Bei Bedarf den Pfad zur Game.log auswählen (standardmäßig im LIVE-Installationsordner).
 3. Den aktuellen aUEC-Kontostand und die Gruppengröße eingeben.
