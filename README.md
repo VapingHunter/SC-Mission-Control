@@ -13,12 +13,20 @@ Made by VapingHunter | Version 1.1.0 | Windows 64 Bit | Kostenlos
 **[Aktuelle Version herunterladen](https://github.com/VapingHunter/SC-Mission-Control/releases/latest)** – Windows 64 Bit
 
 ## Neu in v1.1.0
-- Neuer Live-Telemetrie-Reiter für Spieler, Schiff und Flugwerte.
-- Frei wählbare Kategorien, anpassbare Schriftgröße und gespeicherte Ansicht.
-- In Telemetrie-Sitzungen werden tatsächliche Kontostandsänderungen erfasst und eindeutigen Vorgängen zugeordnet.
-- Ohne Telemetrie bleibt die bisherige Game.log-Auswertung verfügbar.
+- Live-Telemetrie für Spieler, Schiff und Flugwerte mit anpassbarer Ansicht.
+- Optionale Spielerkennung mit automatischer Verbindung und Finanzaufzeichnung.
+- Gemessene Kontostandsänderungen mit Zuordnung bei eindeutigen Vorgängen.
+- Die bisherige Game.log-Auswertung bleibt ohne Telemetrie verfügbar.
 
-Für die optionale Telemetrie im Spiel den Zugriff auf lokale Dienste auf „Nur lokal“ stellen und Spiel-Telemetrie aktivieren. Telemetrie-Aktionen können ausgeschaltet bleiben. Im Reiter „Live Telemetry“ das passende offizielle SDK importieren, die Passphrase aus dem Spiel eingeben und vor dem Sitzungsstart verbinden. Die Telemetrie wird lokal verarbeitet.
+## Telemetrie und Automatik einrichten (optional)
+
+1. **Star Citizen** öffnen. Unter **Optionen → Comms, FOIP, VR & Head Tracking** den Zugriff auf lokale Dienste auf **Nur lokal** und **Spiel-Telemetrie** auf **Ja** stellen. Telemetrie-Aktionen können ausgeschaltet bleiben.
+2. In **Live Telemetry → Verbindung / SDK** die SDK-Bedingungen lesen und akzeptieren. Falls noch nicht importiert, das [passende RSI-SDK](https://developers.robertsspaceindustries.com/sc/sdk/5.0.0/download/) herunterladen und über **SDK ZIP / Ordner importieren** auswählen.
+3. Die **Passphrase für Spiel-Telemetrie** aus den Spieloptionen einfügen und **Spiel erkennen, Telemetrie verbinden und Finanzen starten** aktivieren. Windows speichert die Passphrase lokal verschlüsselt.
+
+**Danach** Mission Control auf demselben PC geöffnet lassen. Sobald Spielername und Kontostand vorliegen, startet der Finanztracker automatisch. Beim Spielende stoppt die automatische Sitzung. Ein manueller Stopp gilt bis zum nächsten Spielstart.
+
+Ohne Automatik auf **Verbinden** klicken und nach „LIVE verbunden“ im Finanzreiter **START** drücken.
 
 ## Funktionen
 - Automatische Auswertung der Game.log während einer Spielsitzung.
