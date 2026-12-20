@@ -1,9 +1,11 @@
 ## v1.1.0
 
-- Neuer Live-Telemetrie-Reiter für Spieler, Schiff und Flugwerte.
-- Frei wählbare Kategorien, anpassbare Schriftgröße und gespeicherte Ansicht.
-- In Telemetrie-Sitzungen werden tatsächliche Kontostandsänderungen erfasst und eindeutigen Vorgängen zugeordnet.
-- Ohne Telemetrie bleibt die bisherige Game.log-Auswertung verfügbar.
+- Live-Telemetrie für Spieler, Schiff und Flugwerte mit anpassbarer Ansicht.
+- Optionale Spielerkennung mit automatischer Verbindung und Finanzaufzeichnung.
+- Gemessene Kontostandsänderungen mit Zuordnung bei eindeutigen Vorgängen.
+- Die bisherige Game.log-Auswertung bleibt ohne Telemetrie verfügbar.
+
+[Einrichtung der Automatik](README.md#telemetrie-und-automatik-einrichten-optional)
 
 ## v1.0.1
 
