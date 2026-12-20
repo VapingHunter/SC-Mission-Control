@@ -1,3 +1,10 @@
+## v1.1.0
+
+- Neuer Live-Telemetrie-Reiter für Spieler, Schiff und Flugwerte.
+- Frei wählbare Kategorien, anpassbare Schriftgröße und gespeicherte Ansicht.
+- In Telemetrie-Sitzungen werden tatsächliche Kontostandsänderungen erfasst und eindeutigen Vorgängen zugeordnet.
+- Ohne Telemetrie bleibt die bisherige Game.log-Auswertung verfügbar.
+
 ## v1.0.1
 
 - **Missionsbeträge:** Belohnungen und Gebühren werden automatisch übernommen, sobald mindestens drei unterschiedliche Nutzer-IDs denselben Betrag im selben Spielbuild bestätigt haben und keine abweichende Beobachtung vorliegt. Nach einem Spielupdate beginnt die Bestätigung für den neuen Build von vorn.
