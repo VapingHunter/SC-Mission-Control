@@ -1,3 +1,7 @@
+## v1.2.2
+
+- Bei aktiviertem **Anti-AFK** wählt Mission Control vor jeder Aktion eine zufällige Wartezeit von **1 bis 13 Minuten**. Das gilt auch für die erste Aktion. Die gewählte Reihenfolge bleibt erhalten.
+
 ## v1.2.1
 - **Tablet-Cockpit** mit Live-Telemetrie, Spielsteuerung und kompakter Finanzübersicht.
 - **Auto-Ansicht** wechselt zwischen Fußweg/EVA und Pilotensitz. Beide Ansichten lassen sich getrennt anpassen.
