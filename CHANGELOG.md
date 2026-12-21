@@ -1,3 +1,10 @@
+## v1.2.1
+- **Tablet-Cockpit** mit Live-Telemetrie, Spielsteuerung und kompakter Finanzübersicht.
+- **Auto-Ansicht** wechselt zwischen Fußweg/EVA und Pilotensitz. Beide Ansichten lassen sich getrennt anpassen.
+- **Steuertasten** auswählen, skalieren und mit dem Finger verschieben.
+- **Geräte** per Einmalcode koppeln und Rechte einzeln vergeben. Die Geräteliste bleibt lokal gespeichert.
+- **Optionales Anti-AFK** mit bis zu zehn wählbaren Telemetrie-Aktionen im Minutenwechsel. Je nach Spielmodus können Aktionen abgelehnt werden. Ein Schutz vor Verbindungsabbrüchen ist nicht garantiert.
+
 ## v1.1.0
 
 - Live-Telemetrie für Spieler, Schiff und Flugwerte mit anpassbarer Ansicht.
