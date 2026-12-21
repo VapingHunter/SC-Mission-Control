@@ -1,65 +1,43 @@
 # SC Mission Control
 
-**Dein persönlicher Finanz- und Missionstracker für Star Citizen.**
+**Windows 64 Bit · v1.2.2 · Kostenlos · Made by VapingHunter**
 
-Made by VapingHunter | Version 1.2.2 | Windows 64 Bit | Kostenlos
+Wie viel bleibt nach einer Mission übrig? SC Mission Control zeigt dir Einnahmen, Ausgaben und deinen Verdienst pro Stunde. Auf einem Tablet kannst du während des Flugs Schiffswerte ablesen und häufig genutzte Funktionen bedienen.
 
-<p align="center">
-  <a href="https://github.com/VapingHunter/SC-Mission-Control/releases/latest">
-    <img alt="AKTUELLE VERSION HERUNTERLADEN" src="https://img.shields.io/badge/%E2%86%93%20AKTUELLE%20VERSION-HERUNTERLADEN-2ea44f?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-</p>
+## [SC Mission Control v1.2.2 für Windows herunterladen](https://github.com/VapingHunter/SC-Mission-Control/releases/download/v1.2.2/SC-Mission-Control-v1.2.2.exe)
 
-**[Aktuelle Version herunterladen](https://github.com/VapingHunter/SC-Mission-Control/releases/latest)** – Windows 64 Bit
+[Release und Dateiinformationen](https://github.com/VapingHunter/SC-Mission-Control/releases/tag/v1.2.2)
 
+Schließe bei einem Update die bisherige Version und starte die neue EXE. Deine Daten und Einstellungen bleiben im bisherigen AppData-Ordner. Eine Python-Installation ist nicht erforderlich. Die EXE ist nicht digital signiert.
 
-## Tablet und Telemetrie
-- **Tablet-Cockpit** mit Live-Telemetrie, Spielsteuerung und kompakter Finanzübersicht.
-- **Auto-Ansicht** wechselt zwischen Fußweg/EVA und Pilotensitz. Beide Ansichten lassen sich getrennt anpassen.
-- **Steuertasten** auswählen, skalieren und mit dem Finger verschieben.
-- **Geräte** per Einmalcode koppeln und Rechte einzeln vergeben. Die Geräteliste bleibt lokal gespeichert.
+## Was du im Blick behältst
 
-## Telemetrie einrichten
-1. In Star Citizen unter **Optionen → Comms, FOIP, VR & Head Tracking** den Zugriff auf lokale Dienste auf **Nur lokal** und **Spiel-Telemetrie** auf **Ja** stellen. Für Steuerung oder Anti-AFK auch **Spiel-Telemetrie-Aktionen** aktivieren. Debug-Infos sind optional.
-2. In Mission Control **Live Telemetry → Verbindung / SDK** öffnen. Das zur Spielversion passende [RSI-SDK](https://developers.robertsspaceindustries.com/sc/sdk/5.0.0/download/) herunterladen, Bedingungen lesen und akzeptieren und die SDK-ZIP importieren.
-3. Die Telemetrie-Passphrase aus dem Spiel am PC einfügen. **Verbinden** wählen oder **Spiel erkennen, Telemetrie verbinden und Finanzen starten** aktivieren. Bei manueller Verbindung im Finanzreiter **START** drücken. Die Game.log-Auswertung funktioniert weiterhin ohne Telemetrie.
+| Bereich | Funktionen |
+| --- | --- |
+| Missionen | Verlauf, Belohnungen, Gebühren und Gruppenanteile |
+| Finanzen | Kontobewegungen, Handel, laufende Kosten, Stundenübersicht und CSV-Export |
+| Live-Telemetrie | Vitalwerte, Schilde, Treibstoff und Flugdaten |
+| Tablet | Anpassbare Anzeigen, verschiebbare Steuertasten und kompakte Finanzübersicht |
 
-## Tablet verbinden
-1. PC und Tablet im selben vertrauenswürdigen Heimnetz verwenden. **HTTP ist unverschlüsselt.** Keine Portweiterleitung einrichten.
-2. Am PC **TABLET** öffnen, Heimnetzadresse, Gerätenamen und Rechte wählen. Steuerung und Finanzen müssen einzeln freigegeben werden. **Code erstellen** anklicken.
-3. Adresse am Tablet im Browser eingeben oder QR-Code scannen. Den sechsstelligen Code innerhalb von fünf Minuten eingeben. Die Seite als Lesezeichen speichern.
+## Schnellstart
 
-Bei einem Update die bisherige EXE schließen und die neue starten. Bestehende AppData-Daten bleiben erhalten.
+Für den Finanztracker reicht die **Game.log**. Prüfe den Dateipfad, gib deinen Kontostand und die Gruppengröße ein und drücke **START**. Da das Spiel nicht jede Buchung protokolliert, lohnt sich ein regelmäßiger Kontostandsabgleich.
 
-## Funktionen
-- Automatische Auswertung der Game.log während einer Spielsitzung.
-- Missionserkennung, Belohnungs-Popup, Missionsgebühren und Gruppenanteile.
-- Erfassung protokollierter Itemkäufe, Verkäufe sowie Warenhandel.
-- Manuelle Kosten für Reparatur, Munition, Quantum- und Hydrogen-Treibstoff sowie Versicherung.
-- Dauerhafte lokale Finanzhistorie über mehrere Sitzungen hinweg.
-- Suche, Kategorie- und Zeitfilter, sortierbare Tabellen und CSV-Export.
-- Tages-, Wochen-, Monats- und Stundenstatistiken.
-- Gemeinsame Missionsbelohnungsdatenbank über Supabase.
+### Live-Telemetrie einrichten
 
-## Schnellstart ohne Telemetrie
-1. Die aktuelle Windows-EXE herunterladen und starten.
-2. Bei Bedarf den Pfad zur Game.log auswählen (standardmäßig im LIVE-Installationsordner).
-3. Den aktuellen aUEC-Kontostand und die Gruppengröße eingeben.
-4. Auf START klicken und Star Citizen spielen.
-5. Bestätigte Missionsbeträge werden automatisch übernommen. Bei offenen Beträgen kannst du das Popup verwenden. Negative Beträge stehen für Gebühren.
-6. Über Versorgung die Reparatur-, Munitions- und Treibstoffkosten nacheinander eingeben. Enter bestätigt oder überspringt ein leeres Feld.
+1. Öffne in Star Citizen **Optionen → Comms, FOIP, VR & Head Tracking**. Stelle **Zugriff auf lokale Dienste** auf **Nur lokal** und **Spiel-Telemetrie** auf **Ja**. Zum reinen Ablesen können **Spiel-Telemetrie-Aktionen** ausgeschaltet bleiben.
+2. Lade das [zur Spielversion passende RSI-SDK](https://developers.robertsspaceindustries.com/sc/sdk/5.0.0/download/) herunter. Öffne **Live Telemetry → Verbindung / SDK**, lies und akzeptiere die Bedingungen und importiere die ZIP-Datei.
+3. Füge die Telemetrie-Passphrase aus dem Spiel am PC ein. Wähle **Verbinden** oder aktiviere die automatische Spielerkennung, damit der Finanztracker startet, sobald die Kontodaten vorliegen.
 
-Python und eine eigene Supabase-Einrichtung sind nicht erforderlich. Beim Kontoabgleich werden negative Abweichungen zur Schätzung als sonstige Ausgabe erfasst.
+### Tablet verbinden
 
-## Datenschutz und Cloud
-Persönliche Finanzdaten werden lokal in SQLite gespeichert. Freigegebene Tablets erhalten die Finanzübersicht der aktuellen Sitzung. Gemeinsame Missionswerte werden mit Supabase synchronisiert. Das Tool verwendet einen lokalen Cloud-Cache und kann bei einem Verbindungsausfall weiterarbeiten. Die Synchronisation erfolgt beim Programmstart, während aktiver Sitzungen regelmäßig alle fünf Minuten und ansonsten alle 15 Minuten. Bei geschlossenem Tool erfolgen keine Abfragen.
+1. Verbinde PC und Tablet mit demselben vertrauenswürdigen Heimnetz. **Die Verbindung nutzt unverschlüsseltes HTTP.** Richte keine Portweiterleitung ein.
+2. Öffne am PC **TABLET**, wähle die Heimnetzadresse, gib einen Gerätenamen ein und vergib die gewünschten Rechte. Für die Steuerung müssen auch im Spiel die Telemetrie-Aktionen aktiviert sein.
+3. Wähle **Code erstellen**. Tippe die angezeigte Adresse im Tablet-Browser ein oder scanne den QR-Code. Gib den sechsstelligen Einmalcode innerhalb von fünf Minuten ein.
+4. Speichere die Seite als Lesezeichen. Unter **Auto** kannst du die Ansichten für den Pilotensitz und für unterwegs zu Fuß getrennt anpassen.
 
-## Hinweise
-Nicht alle Spieltransaktionen sind in der Game.log enthalten. Nicht eindeutig belegbare Zahlungen müssen gegebenenfalls manuell erfasst werden. Geschätzte Missionsbelohnungen sind von bestätigten Buchungen zu unterscheiden. Alte, unvollständige Archivdaten können nicht vollständig rekonstruiert werden.
+## Daten und Hinweise
 
-Die EXE ist nicht digital signiert. Windows SmartScreen kann eine Warnung anzeigen. Das Tool ist ein unabhängiges Fanprojekt und kein offizielles Produkt von Cloud Imperium Games.
+Dein Finanzverlauf bleibt lokal. Die aktuelle Finanzübersicht wird nur für Geräte mit entsprechender Freigabe bereitgestellt. Allgemeine Missionswerte werden über Supabase ausgetauscht.
 
-## Autor
-VapingHunter
-
-[Versionshinweise](CHANGELOG.md)
+SC Mission Control ist ein unabhängiges Fanprojekt. Beachte die [RSI-Vorgaben für die Telemetrie-API](https://developers.robertsspaceindustries.com/sc/sdk/5.0.0/telemetry/).
