@@ -2,7 +2,7 @@
 
 **Dein persönlicher Finanz- und Missionstracker für Star Citizen.**
 
-Made by VapingHunter | Version 1.2.1 | Windows 64 Bit | Kostenlos
+Made by VapingHunter | Version 1.2.2 | Windows 64 Bit | Kostenlos
 
 <p align="center">
   <a href="https://github.com/VapingHunter/SC-Mission-Control/releases/latest">
@@ -12,12 +12,16 @@ Made by VapingHunter | Version 1.2.1 | Windows 64 Bit | Kostenlos
 
 **[Aktuelle Version herunterladen](https://github.com/VapingHunter/SC-Mission-Control/releases/latest)** – Windows 64 Bit
 
-## Neu in v1.2.1
+## Neu in v1.2.2
+
+Bei aktiviertem **Anti-AFK** wählt Mission Control vor jeder Aktion eine zufällige Wartezeit von **1 bis 13 Minuten**. Das gilt auch für die erste Aktion. Die gewählte Reihenfolge bleibt erhalten.
+
+## Tablet und Telemetrie
 - **Tablet-Cockpit** mit Live-Telemetrie, Spielsteuerung und kompakter Finanzübersicht.
 - **Auto-Ansicht** wechselt zwischen Fußweg/EVA und Pilotensitz. Beide Ansichten lassen sich getrennt anpassen.
 - **Steuertasten** auswählen, skalieren und mit dem Finger verschieben.
 - **Geräte** per Einmalcode koppeln und Rechte einzeln vergeben. Die Geräteliste bleibt lokal gespeichert.
-- **Optionales Anti-AFK** mit bis zu zehn wählbaren Telemetrie-Aktionen im Minutenwechsel. Je nach Spielmodus können Aktionen abgelehnt werden. Ein Schutz vor Verbindungsabbrüchen ist nicht garantiert.
+- **Optionales Anti-AFK** mit bis zu zehn wählbaren Telemetrie-Aktionen. Je nach Spielmodus können Aktionen abgelehnt werden. Ein Schutz vor Verbindungsabbrüchen ist nicht garantiert.
 
 ## Telemetrie einrichten
 1. In Star Citizen unter **Optionen → Comms, FOIP, VR & Head Tracking** den Zugriff auf lokale Dienste auf **Nur lokal** und **Spiel-Telemetrie** auf **Ja** stellen. Für Steuerung oder Anti-AFK auch **Spiel-Telemetrie-Aktionen** aktivieren. Debug-Infos sind optional.
